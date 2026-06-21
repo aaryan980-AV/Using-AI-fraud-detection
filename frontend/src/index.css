@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@theme {
+  --color-primary: #004C97;
+  --color-navy: #00264D;
+  --color-orange: #F58220;
+  --color-accent: #00AEEF;
+  --color-bg-light: #F5F7FA;
+  --color-bgLight: #F5F7FA;
+  --color-dark-text: #1E293B;
+  --color-darkText: #1E293B;
+  --color-muted-text: #475569;
+  --color-mutedText: #475569;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #F5F7FA;
+  color: #1E293B;
+  font-family: 'Inter', sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar to match banking premium style */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F5F7FA;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #004C97;
+}

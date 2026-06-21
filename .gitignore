@@ -1,0 +1,29 @@
+# Datasets (too large for GitHub)
+DataSet.csv
+backend/dataset/DataSet.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.env
+
+# Frontend / JS
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+
+# Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store

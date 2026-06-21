@@ -1,0 +1,140 @@
+{
+    "random_forest": {
+        "accuracy": 0.9994496422674739,
+        "precision": 1.0,
+        "recall": 0.9375,
+        "f1_score": 0.967741935483871,
+        "confusion_matrix": [
+            [
+                1801,
+                0
+            ],
+            [
+                1,
+                15
+            ]
+        ]
+    },
+    "xgboost": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "confusion_matrix": [
+            [
+                1801,
+                0
+            ],
+            [
+                0,
+                16
+            ]
+        ]
+    },
+    "feature_importances": [
+        {
+            "feature": "F3912",
+            "display_name": "Transaction Param F3912",
+            "importance": 0.32929525983245816
+        },
+        {
+            "feature": "F2230",
+            "display_name": "Month Activity",
+            "importance": 0.14463378172220942
+        },
+        {
+            "feature": "F270",
+            "display_name": "Transaction Param F270",
+            "importance": 0.0496617517780158
+        },
+        {
+            "feature": "F2074",
+            "display_name": "Transaction Param F2074",
+            "importance": 0.04618219356825494
+        },
+        {
+            "feature": "F267",
+            "display_name": "Transaction Param F267",
+            "importance": 0.03178422874103408
+        },
+        {
+            "feature": "F162",
+            "display_name": "Transaction Param F162",
+            "importance": 0.03172235224885341
+        },
+        {
+            "feature": "F3640",
+            "display_name": "Transaction Param F3640",
+            "importance": 0.029696238100026282
+        },
+        {
+            "feature": "F2184",
+            "display_name": "Transaction Param F2184",
+            "importance": 0.02947958365301143
+        },
+        {
+            "feature": "F2076",
+            "display_name": "Transaction Param F2076",
+            "importance": 0.0284192442291413
+        },
+        {
+            "feature": "F1966",
+            "display_name": "Transaction Param F1966",
+            "importance": 0.02299348729716384
+        },
+        {
+            "feature": "F2182",
+            "display_name": "Transaction Param F2182",
+            "importance": 0.022424116826288185
+        },
+        {
+            "feature": "F1968",
+            "display_name": "Transaction Param F1968",
+            "importance": 0.022193840687621313
+        }
+    ],
+    "selected_features": [
+        "F3912",
+        "F267",
+        "F159",
+        "F2686",
+        "F3908",
+        "F270",
+        "F265",
+        "F2578",
+        "F3229",
+        "F3231",
+        "F157",
+        "F886",
+        "F2285",
+        "F2779",
+        "F268",
+        "F162",
+        "F3337",
+        "F3339",
+        "F2184",
+        "F2074",
+        "F2076",
+        "F2182",
+        "F160",
+        "F1968",
+        "F1966",
+        "F158",
+        "F266",
+        "F61",
+        "F3228",
+        "F3226",
+        "F996",
+        "F1104",
+        "F3640",
+        "F2481",
+        "F1212",
+        "F3886",
+        "F3890",
+        "F3891",
+        "F3892",
+        "F3893",
+        "F2230",
+        "F3889"
+    ]
+}
